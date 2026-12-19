@@ -1,0 +1,6 @@
+{
+  "season_event": "default",
+  "ads_enabled": false,
+  "rewarded_continues_limit": 2,
+  "interstitial_every_n_losses": 5
+}
