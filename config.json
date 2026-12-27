@@ -1,6 +1,9 @@
 {
   "season_event": "default",
   "ads_enabled": false,
-  "rewarded_continues_limit": 2,
+  "banner_ad_unit_id": "",
+  "interstitial_ad_unit_id": "",
+  "rewarded_ad_unit_id": "",
+  "rewarded_continues_limit": 3,
   "interstitial_every_n_losses": 5
 }
